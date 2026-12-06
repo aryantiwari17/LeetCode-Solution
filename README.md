@@ -24,6 +24,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/aryantiwari17/Aryan-tiwari/tree/master/0001-two-sum) |
 | [0085-maximal-rectangle](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
+| [0283-move-zeroes](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0435-non-overlapping-intervals) |
 | [0622-design-circular-queue](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0704-binary-search) |
@@ -92,4 +93,8 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0622-design-circular-queue) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
