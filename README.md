@@ -53,6 +53,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
+| [0144-binary-tree-preorder-traversal](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0155-min-stack) |
 ## Matrix
 |  |
@@ -99,4 +100,16 @@
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0283-move-zeroes) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/aryantiwari17/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
